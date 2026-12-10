@@ -1,0 +1,1 @@
+This experiment introduces Git as a distributed version control system. It demonstrates repository creation, file staging, committing changes, checking repository status, comparing modifications, and viewing commit history using Git commands.
