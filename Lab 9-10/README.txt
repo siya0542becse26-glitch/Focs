@@ -1,0 +1,1 @@
+This experiment demonstrates process creation and management in Linux using system calls such as fork(), exec(), and wait(). It explains parent-child relationships, process IDs, process synchronization, and the process lifecycle.
