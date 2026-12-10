@@ -1,0 +1,1 @@
+This experiment demonstrates how to create and manage a GitHub repository and connect it with a local Git repository. It covers remote repository configuration, pushing and pulling changes, cloning repositories, and synchronizing local and remote repositories.
