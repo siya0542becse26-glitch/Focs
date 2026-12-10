@@ -1,0 +1,1 @@
+This experiment focuses on managing directories using Linux commands such as cd, pwd, mkdir, and rmdir. It explains directory creation, navigation, path identification, and removal of empty directories.
