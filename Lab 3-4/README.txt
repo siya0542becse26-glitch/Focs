@@ -1,0 +1,1 @@
+This experiment covers fundamental Linux commands used for file management, directory navigation, and viewing file contents. Commands such as ls, cd, cp, mv, rm, cat, less, whereis, and whatis are explored.
