@@ -1,0 +1,1 @@
+This experiment focuses on installing, configuring, and customizing the Linux operating system using Oracle VirtualBox. It introduces the GCC compiler, explains the compilation and execution of C programs, and demonstrates file timestamp management and automated program execution using Makefiles
