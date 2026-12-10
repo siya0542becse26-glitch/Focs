@@ -1,0 +1,1 @@
+This experiment explains the concept of virtualization and demonstrates the creation and usage of an Ubuntu virtual machine using Oracle VirtualBox. It covers virtual machine configuration, operating system installation, and basic Linux operations.
