@@ -1,0 +1,1 @@
+This experiment explores Linux memory management and memory allocation techniques. It uses commands such as free and vmstat to monitor memory usage and studies memory allocation system calls and functions such as malloc(), sbrk(), and mmap().
