@@ -1,0 +1,1 @@
+This experiment demonstrates the creation and configuration of an Ubuntu virtual machine using Google Cloud Compute Engine. It also covers accessing the virtual machine through SSH and performing basic Linux operations such as file creation, directory management, and system information checking.
