@@ -1,0 +1,1 @@
+This experiment focuses on practical Linux command-line operations, including file creation, directory management, file copying, moving, deleting, and viewing file contents. It also demonstrates the use of command help and documentation utilities
