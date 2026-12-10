@@ -1,0 +1,1 @@
+This experiment introduces Linux commands used for user identification, system information, and user management. Commands such as su, sudo, man, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, and clear are studied.
